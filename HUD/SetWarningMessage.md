@@ -8,10 +8,8 @@ ns: HUD
 void SET_WARNING_MESSAGE(char* entryLine1, int instructionalKey, char* entryLine2, BOOL p3, int p4, cs_type(AnyPtr) char* background, cs_type(AnyPtr) char* p6, BOOL showBg, int errorCode);
 ```
 
-**instructionalKey enum list**:
-
-```
-enum INSTRUCTIONAL_BUTTON_TYPES
+```c
+enum eInstructionalButtonTypes
 {
     NONE = 0,
     SELECT = 1,
@@ -74,7 +72,7 @@ enum INSTRUCTIONAL_BUTTON_TYPES
 Note: this list is definitely NOT complete, but these are the ones I've been able to find before giving up because it's such a boring thing to look for 'good' combinations.
 
 **Result of the example code:**
-[https://i.imgur.com/imwoimm.png](https://i.imgur.com/imwoimm.png)
+![](https://i.imgur.com/aG6ROkP.png)
 
 
 ## Parameters

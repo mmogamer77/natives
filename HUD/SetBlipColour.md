@@ -8,9 +8,17 @@ ns: HUD
 void SET_BLIP_COLOUR(Blip blip, int color);
 ```
 
-See https://docs.fivem.net/docs/game-references/blips/#BlipColors
-
 ## Parameters
-* **blip**: 
-* **color**: 
+* **blip**: The blip handle to set the color of
+* **color**: This can be a hex color code, or a [blip color](https://docs.fivem.net/docs/game-references/blips/#blip-colors).
 
+## Examples
+```lua
+local coords = GetEntityCoords(PlayerPedId())
+local blip = AddBlipForCoord(coords.x, coords.y, coords.z)
+
+SetBlipColour(blip, 1) -- Sets the color to red (see list above)
+
+-- You can also use a hex like so:
+SetBlipColour(blip, 0x3A7F3AFF) -- Our custom green
+```
